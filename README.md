@@ -3,7 +3,7 @@
 **圆桌会议——Claude Code、Codex、反重力三家联合。**
 *Three desktop AI agents from three vendors, one folder, one team: they split the work, review and rebut each other, settle disagreements by evidence or vote, and hand you only the final result.*
 
-让 **Claude Code、Codex、Google Antigravity（反重力）三个桌面版 AI 在同一个文件夹里组队干活**：
+让 **Claude Code、Codex、Google Antigravity 三个桌面版 AI 在同一个文件夹里组队干活**：
 你在 Claude 里说一次任务和分工，三方各自干活，然后**互相提意见、补充、反驳、修改**，分歧在内部解决（看证据，不行就投票），
 最后只把成果交给你。Codex 和反重力都在**各自的桌面版对话里**干活，你想看就能看。
 
